@@ -15,4 +15,4 @@ Speechless Voice
 Un rapide prototype de trois jours d'un précédent hackathon pour permettre aux muets de parler à partir de émottions de sons.
 
 ### Qu'attendez vous de cet événement ? 
-Expérimenter, avec une équipe,  le concept de pouvoir parler universellement par la composition de mouvements de doigts. Vérifier les risques et moyens de ventes de la solution en open source. Tester de visité le Marco sans savoir parler la langue à partir du prototype lundi.
+Expérimenter, avec une équipe,  le concept de pouvoir parler universellement par la composition de mouvements de doigts. Vérifier les risques et moyens de ventes de la solution en open source. Expérimenter la visite du Marco sans savoir parler la langue à partir du prototype durant la journée de lundi.
