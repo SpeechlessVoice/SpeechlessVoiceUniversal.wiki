@@ -12,7 +12,14 @@ Encore une fois ! Pas de détails inutiles! Maîtres mots: La concision, la pré
 ### 4. Besoins: 10 secondes
 "De qui avez-vous besoin dans votre équipe (développeur, marketing, designer ou infographiste, juriste?)"
 
-
+### Tips & Tricks
+Voici quelques conseils de plus:
+- Faites-vous comprendre: ça sert à rien si l’audience n’a rien compris de ce que vous racontez.
+- Soyez concis: Un pitch contient aussi peu de mots que possible et n’entre pas dans les détails inutiles.
+- Soyez clair : utilisez des termes simples. Evitez  les expressions compliquées, les acronymes, les sigles.
+- Soyez consistent : un seul message, une seule histoire.
+- Attitude sur scène : ayez l’air confiant, amusez vous, montrez de la passion, de l’honnêteté.
+- Testez votre pitch :  Chronométrez chez vous; Fermez vos yeux pendant que quelqu’un lit à haute voix votre pitch! Testez sur un public composé de quelques amis.
 
 
 ---------------------------------
