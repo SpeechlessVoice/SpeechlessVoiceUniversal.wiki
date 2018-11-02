@@ -1,16 +1,24 @@
 ## Fire pitch (60s)
 ### 1. Introduction: 10 secondes
 "Présentez-vous et donnez votre parcours en quelques mots.Soyez bref. Juste votre nom, ce que vous faites dans la vie, votre background."
+Digital Nomade - Rechercheur - Développeur
 
 ### 2. Problématique: 20 secondes
 "Présentez la problématique que votre projet va résoudre. De préférence, commencez par une histoire, une question rhétorique, un exemple intéressant ou une information d’actualité passionnante. Bref, soyez imaginatif pour captiver l’auditoire. Pas de détails inutiles! Soyez concis !"
+ En essaynt d'aider les muets à l'aident d'un nouvelle technologie, me suis apercu que moi même j'ai été muet en visitant le monde. Par la beauté des l'architectures et de leur citoyens. Mais aussi par l'incapacité de parler avec la population.
 
 ### 3. Vision: 20 secondes
 "Décrivez votre  projet et comment il répond à la problèmatique. Expliquez votre vision en relevant les bénéfices qu’apporte votre solution; Soyez différent et montrez pourquoi votre solution est unique. Donnez un nom à votre projet !
 Encore une fois ! Pas de détails inutiles! Maîtres mots: La concision, la précision."
+J'aimerai parler Arab à l'aide de voix préenregistré et visiter la ville.
+
 
 ### 4. Besoins: 10 secondes
 "De qui avez-vous besoin dans votre équipe (développeur, marketing, designer ou infographiste, juriste?)"
+- Sound designer ou un geek débutant pour gérer les sons.
+- Une personne native du Maroc pour travailler sur les sons.
+- Tout personne motivé par un projet utile pour voyager le monde.
+
 
 ### Tips & Tricks
 Voici quelques conseils de plus:
