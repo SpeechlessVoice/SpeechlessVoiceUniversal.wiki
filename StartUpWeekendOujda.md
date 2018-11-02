@@ -14,10 +14,10 @@ Encore une fois ! Pas de détails inutiles! Maîtres mots: La concision, la pré
 
 ### 4. Besoins: 10 secondes
 "De qui avez-vous besoin dans votre équipe (développeur, marketing, designer ou infographiste, juriste?)"
-Pour tentez cette démonstration, nous aurons besoin d'un: 
+*Pour tentez cette démonstration, nous aurons besoin d'un: 
 - Sound designer ou un geek débutant pour gérer les sons.
 - d'une personne native du Maroc pour travailler sur les sons.
-- d'une personne motivé par un projet utile pour voyager le monde.
+- d'une personne motivé par un projet utile pour voyager le monde.*
 
 
 ### Tips & Tricks
