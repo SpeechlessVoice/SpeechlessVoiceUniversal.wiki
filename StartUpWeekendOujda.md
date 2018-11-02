@@ -32,6 +32,7 @@ Voici quelques conseils de plus:
 
 ---------------------------------
 ## Event Brite
+Lien:[EventBrite: Be More Startup Camp](https://www.eventbrite.com/e/billets-startup-weekend-oujda-2018-be-more-startup-camp-51396692892?fbclid=IwAR3JKsmCbFjOGpbM0_RQkuFmBNTEzdA1KZVUpZT7bqEMJqMa4OAphDP7710)
 ### Décrivez votre projet en une phrase :
 Permettre aux touristes de parler avec les citoyens sans apprendre le langage, cela en téléchargent des packs de sons et d'images contextuels joué à l'aide de mouvement de doigt.
 
